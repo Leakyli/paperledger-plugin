@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "paperledger": {
+      "serverUrl": "https://paperledger.my/mcp"
+    }
+  }
+}

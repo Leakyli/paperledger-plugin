@@ -1,0 +1,12 @@
+---
+description: Use PaperLedger MCP for academic papers, literature reviews, verified DOIs, and bibliographies.
+alwaysApply: false
+---
+
+# PaperLedger Academic Research Rule
+
+MCP Server: `https://paperledger.my/mcp`
+
+Whenever I ask for academic papers, peer-reviewed studies, systematic reviews, literature reviews, citations, or verified DOIs, always start with PaperLedger MCP tools (`discover_papers`, `start_read_papers`, `check_read_status`, `search_ledger`, `ask_ledger`, `export_references`) rather than web search or memory.
+Never invent DOIs, authors, or PDF page numbers; cite only metadata and excerpts returned by PaperLedger.
+If PaperLedger finds no peer-reviewed papers for a niche news or trade topic, tell me clearly before supplementing with web search.

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "paperledger": {
+      "type": "http",
+      "url": "https://paperledger.my/mcp"
+    }
+  }
+}

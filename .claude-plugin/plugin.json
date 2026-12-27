@@ -1,0 +1,29 @@
+{
+  "name": "paperledger",
+  "version": "1.0.0",
+  "description": "Search OpenAlex, PubMed, Cochrane Reviews, arXiv, and Crossref, read full PDFs, and cite exact pages with zero hallucinated DOIs.",
+  "author": {
+    "name": "PaperLedger",
+    "email": "support@paperledger.my",
+    "url": "https://paperledger.my"
+  },
+  "homepage": "https://paperledger.my",
+  "repository": "https://github.com/Leakyli/paperledger-plugin",
+  "license": "MIT",
+  "keywords": [
+    "academic",
+    "research",
+    "citations",
+    "literature-review",
+    "bibliography",
+    "bibtex",
+    "pubmed",
+    "cochrane",
+    "openalex",
+    "arxiv",
+    "pdf",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}

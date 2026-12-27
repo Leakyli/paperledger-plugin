@@ -1,0 +1,35 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "paperledger",
+  "displayName": "PaperLedger",
+  "version": "1.0.0",
+  "description": "Search OpenAlex, PubMed, Cochrane Reviews, arXiv, and Crossref, read full PDFs, and cite exact pages with zero hallucinated DOIs.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Find 10 recent peer-reviewed papers on solid-state battery dendrite suppression with verified DOIs",
+    "Run a literature review on LLM KV-cache compression and export an IEEE bibliography",
+    "List my PaperLedger workspaces and export BibTeX references from my latest ledger"
+  ],
+  "author": {
+    "name": "PaperLedger",
+    "email": "support@paperledger.my",
+    "url": "https://paperledger.my"
+  },
+  "homepage": "https://paperledger.my",
+  "repository": "https://github.com/Leakyli/paperledger-plugin",
+  "license": "MIT",
+  "keywords": [
+    "academic",
+    "research",
+    "citations",
+    "literature-review",
+    "bibliography",
+    "bibtex",
+    "pubmed",
+    "cochrane",
+    "openalex",
+    "arxiv",
+    "pdf",
+    "mcp"
+  ]
+}
