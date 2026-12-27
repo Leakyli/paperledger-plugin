@@ -7,7 +7,7 @@ PaperLedger searches **OpenAlex, PubMed, Europe PMC, Cochrane Reviews, arXiv, Op
 - **Website:** https://paperledger.my
 - **Hosted MCP Endpoint:** `https://paperledger.my/mcp`
 - **Auth:** OAuth 2.1 with PKCE (`S256`) and RFC 7591 dynamic client registration, or scoped Bearer API tokens (`pl_live_...`) created inside **Connect Your AI** at https://paperledger.my
-- **Pricing:** Free tier (100 monthly credits, no card required), optional **BYOK** (bring your own API key at \$0 PaperLedger cost), and optional Pro/Gene plans. Five read/search/export tools cost **0 credits**.
+- **Pricing:** Free tier (150 weekly credits, no card required), optional **BYOK** (bring your own API key at \$0 PaperLedger cost), and optional Pro/Gene plans. Five read/search/export tools cost **0 credits**.
 
 ## What Is Included
 
