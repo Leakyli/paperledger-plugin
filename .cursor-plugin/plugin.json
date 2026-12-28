@@ -1,6 +1,6 @@
 {
   "name": "paperledger",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Search OpenAlex, PubMed, Cochrane Reviews, arXiv, and Crossref, read full PDFs, and cite exact pages with zero hallucinated DOIs.",
   "author": {
     "name": "PaperLedger",

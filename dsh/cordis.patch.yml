@@ -1,0 +1,15 @@
+- insert:
+    - id: mcp-paperledger
+      name: '@deepseek-ai/dsh-mcp-client'
+      inject: [credentials]
+      config:
+        serverName: paperledger
+        transport: streamable-http
+        url: https://paperledger.my/mcp
+        headers:
+          Authorization: 'Bearer ${credential:PAPERLEDGER_MCP_TOKEN}'
+        expandTemplates: true
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 180000
+        failOnStartupError: true
+        toolLoading: eager

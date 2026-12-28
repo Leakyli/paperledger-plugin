@@ -1,6 +1,6 @@
 # PaperLedger Plugin & Skill Bundle
 
-Verified academic literature research plugin and portable skill bundle for **Google Antigravity**, **Cursor**, **VS Code**, **Claude Code**, **Claude Desktop / Claude.ai**, **ChatGPT**, and other MCP-compatible AI agents.
+Verified academic literature research plugin and portable skill bundle for **Google Antigravity**, **Cursor**, **VS Code**, **Claude Code**, **Claude Desktop / Claude.ai**, **ChatGPT**, **DeepSeek Harness**, and other MCP-compatible AI agents.
 
 PaperLedger searches **OpenAlex, PubMed, Europe PMC, Cochrane Reviews, arXiv, OpenReview, and Crossref**, reads full open-access PDFs asynchronously, cites exact PDF pages, and exports exact, hallucination-free bibliographies (**APA 7th, IEEE, Harvard, Vancouver, BibTeX, and RIS**) directly from verified source metadata.
 
@@ -23,6 +23,9 @@ PaperLedger searches **OpenAlex, PubMed, Europe PMC, Cochrane Reviews, arXiv, Op
 | `.cursor-plugin/plugin.json` | Cursor plugin manifest |
 | `.cursor/rules/paperledger.mdc` | Copy-ready Cursor research routing rule |
 | `.mcp.json` | Cross-client remote HTTP MCP server config |
+| `dsh/package.json` | DeepSeek Harness bundle manifest (MCP client, locale, icon) |
+| `dsh/cordis.patch.yml` | DeepSeek Harness MCP connection definition |
+| `dsh/docs/DETAIL.md` | DeepSeek Harness plugin detail and usage notes |
 
 ## Quick Install
 
@@ -61,6 +64,28 @@ Click to register the hosted MCP server:
 ### Claude Code / Codex CLI / Agent Skills
 
 Use the hosted MCP config in `.mcp.json` (or copy `skills/paperledger-research` and `skills/paperledger-literature-review` into your agent's skills directory). For headless CLIs, create a scoped Bearer token (`pl_live_...`) with a daily credit cap in **Connect Your AI -> Manual & Tokens** on https://paperledger.my.
+
+### DeepSeek Harness (DSH)
+
+Native DeepSeek Harness support lives in [`dsh/`](dsh/): a configuration-only DSH bundle that connects `https://paperledger.my/mcp` using a credential reference, plus the two PaperLedger skills. Tested with DeepSeek Harness Desktop `0.4.0-rc.1`.
+
+1. Clone this repository locally.
+2. In PaperLedger, open **Connect Your AI -> Manual & Tokens** and create a scoped token (`read`, `write`, `spend`) for DeepSeek Harness.
+3. In DeepSeek Harness, store that token as the credential reference `PAPERLEDGER_MCP_TOKEN`. The DSH credential file is `%USERPROFILE%\.dsh\.credentials.yaml` on Windows or `~/.dsh/.credentials.yaml` on Linux/macOS; add it under `refs:`:
+
+   ```yaml
+   version: 1
+   refs:
+     PAPERLEDGER_MCP_TOKEN: "pl_live_..."
+   records:
+     # existing DSH records stay unchanged
+   ```
+
+4. Install the local bundle from the cloned repository's `dsh/` directory: in DeepSeek Harness open **Plugins** and add/install the local package `dsh/`. The bundle id is `@local/paperledger-dsh` and it registers the MCP server as `paperledger`.
+5. Install both skills into the DSH user skill library. From the repository root, copy `skills/paperledger-research` and `skills/paperledger-literature-review` into `~/.dsh/skills/` (`%USERPROFILE%\.dsh\skills\` on Windows). DSH discovers them as `paperledger-research` and `paperledger-literature-review`.
+6. Enable the plugin. Eight tools appear as `mcp__paperledger__list_ledgers`, `discover_papers`, `list_papers`, `start_read_papers`, `check_read_status`, `search_ledger`, `ask_ledger`, `export_references`. A read-only `list_ledgers` call verifies the connection and credentials.
+
+The credential reference is resolved by DSH's credential store; no token is stored in this repository or in the DSH bundle. If the tools do not appear, confirm the credential reference exists and the bundle is enabled.
 
 ## Example Prompts
 

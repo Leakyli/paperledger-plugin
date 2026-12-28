@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "PaperLedger",
+    "description": "Connects the hosted PaperLedger academic research MCP server for verified discovery, full-PDF reading, cited answers and bibliography export. The PaperLedger research skills are installed in the user skill library.",
+    "detail": "docs/DETAIL.md"
+  }
+}
