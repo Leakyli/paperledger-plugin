@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "paperledger",
   "displayName": "PaperLedger",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Search OpenAlex, PubMed, Cochrane Reviews, arXiv, and Crossref, read full PDFs, and cite exact pages with zero hallucinated DOIs.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

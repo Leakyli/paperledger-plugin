@@ -17,7 +17,7 @@ Endpoint: `https://paperledger.my/mcp` (Streamable HTTP, OAuth 2.1 with PKCE `S2
 | Tool | Required Scope | Cost (Standard) | Key Parameters | Purpose |
 | --- | --- | --- | --- | --- |
 | `list_ledgers` | `read` | 0 credits | `limit` (1-50, default 20) | List existing research workspaces and paper counts. |
-| `discover_papers` | `write`, `spend` | 1 credit | `query`, `domain`, `min_year`, `topic_slug`, `per_source_limit` | Search, deduplicate, and score papers across the 7 indexes. Returns top 15 candidates. |
+| `discover_papers` | `write`, `spend` | 1 credit | `query`, `domain`, `language`, `min_year`, `topic_slug`, `per_source_limit` | Search, deduplicate, and score papers across the 7 indexes (with optional language filter such as `"auto"`, `"any"`, `"zh"`, `"ja"`, `"ko"`, `"en"`, `"es"`, `"fr"`, `"de"`, `"pt"`, `"ar"`, `"ru"`). Returns top 15 candidates. |
 | `list_papers` | `read` | 0 credits | `topic_slug`, `status`, `limit` (1-50) | Inspect candidate and ingested paper metadata in a workspace. |
 | `start_read_papers` | `write`, `spend` | 2 credits/paper | `topic_slug`, `paper_ids` (max 10), `limit` | Queue async full-PDF/abstract ingestion jobs and return `job_ids` immediately. |
 | `check_read_status` | `read` | 0 credits | `topic_slug`, `job_ids` | Poll async ingestion progress and workspace readiness counts. |
